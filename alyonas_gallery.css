@@ -1,52 +1,45 @@
-* {
-  box-sizing: border-box;
-}
-
 body {
-  margin: 0;
   background-color: #e0fffb;
   color: #21005c;
   font-family: Georgia, serif;
+  margin: 0;
 }
 
-/* orange border around the whole page */
 .page {
   border: 10px solid #ffb43e;
-  padding: 0 20px 18px 20px;
+  padding: 10px;
   min-height: 100vh;
+  box-sizing: border-box;
+  position: relative;
+  animation: borderFade 2s;
 }
 
 header, main {
   max-width: 900px;
-  margin: 0 auto;
+  margin: auto;
 }
 
-/* ---------- header and nav ---------- */
-
-header {
-  text-align: center;
-  position: relative;
-}
-
+/* top */
 .site-name {
   position: absolute;
   top: -10px;
   left: 50%;
   transform: translateX(-50%);
   font-size: 9px;
+  line-height: 10px;
   font-weight: bold;
+  white-space: nowrap;
 }
 
 nav {
   text-align: center;
-  padding: 23px 0 8px 0;
+  margin-bottom: 15px;
 }
 
 nav a {
   color: #21005c;
-  font-size: 13px;
-  margin: 0 3px;
   text-decoration: none;
+  margin: 5px;
 }
 
 nav a:hover {
@@ -57,44 +50,28 @@ nav a.active {
   text-decoration: underline;
 }
 
-/* ---------- headings ---------- */
-
+/* headings */
 h1, h2 {
   font-family: Arial, sans-serif;
   text-align: center;
 }
 
-.welcome-title {
-  font-size: 38px;
-  margin: 18px 0 8px 0;
-}
-
-/* PATTERNS, POSTERS, LOGOS */
 .section-title {
-  font-size: 25px;
   text-align: center;
-  margin: 10px 0 7px 0;
 }
 
 hr {
-  border: 0;
-  border-top: 4px solid #f5b642;
-  margin: 10px 0;
+  border: 2px solid #f5b642;
 }
 
-/* ---------- images ---------- */
-
-/* makes sure no picture is wider than the page */
+/* pictures */
 img {
   max-width: 100%;
-  height: auto;
-  animation: fadeIn 1.5s;
+  animation: rise 1.5s;
 }
 
-.hero-art img {
-  display: block;
+.hero-art img, .skyline, .logo-art img {
   width: 100%;
-  margin: 0 auto;
 }
 
 .pattern-art {
@@ -102,96 +79,44 @@ img {
 }
 
 .pattern-art img {
-  display: block;
-  width: 88%;
-  margin: 0 auto;
+  width: 90%;
 }
 
-/* two posters side by side */
 .poster-pair {
   display: flex;
   justify-content: center;
-  gap: 8px;
 }
 
 .poster-pair img {
   width: 48%;
+  margin: 3px;
 }
 
-.logo-art {
-  text-align: center;
-  padding: 10px 0;
-}
-
-.logo-art img {
-  width: 100%;
-}
-
-/* ---------- footer ---------- */
-
+/* footer */
 .footer, .about-footer {
-  font-size: 12px;
   text-align: center;
-  line-height: 1.4;
-  margin: 15px 0 8px 0;
+  font-size: 12px;
 }
 
-/* ---------- about page ---------- */
-
+/* about page */
 .about-row {
   display: flex;
-  gap: 10px;
 }
 
 .about-text {
   flex: 1;
+  padding: 10px;
   font-size: 14px;
-  line-height: 1.4;
-}
-
-.about-text h1 {
-  font-size: 14px;
-  margin: 10px 0 28px 0;
-}
-
-.about-text p {
-  margin: 0 0 4px 0;
 }
 
 .about-row img {
   width: 60%;
 }
 
-.about-row.second img {
-  width: 65%;
-}
-
-.about-main hr {
-  margin: 16px 0 18px 0;
-}
-
-/* ---------- contact page ---------- */
-
-.contact-title {
-  font-size: 27px;
-  margin: 16px 0 30px 0;
-}
-
-.skyline {
-  display: block;
-  width: 100%;
-  margin: 0 auto;
-}
-
-.contact-main hr {
-  margin: 28px 0 16px 0;
-}
-
+/* contact page */
 .contact-info {
   font-size: 20px;
   font-weight: bold;
-  line-height: 1.4;
-  margin: 16px 7px 18px 7px;
 }
 
 .contact-info a {
@@ -201,30 +126,29 @@ img {
 
 .hand-art {
   text-align: center;
-  padding: 7px 0 10px 0;
 }
 
 .hand-art img {
   width: 140px;
 }
 
-/* ---------- animation ---------- */
-
-@keyframes fadeIn {
+/* animations */
+@keyframes borderFade {
   from {
-    opacity: 0;
+    border-color: transparent;
   }
   to {
-    opacity: 1;
+    border-color: #ffb43e;
   }
 }
 
-/* ---------- phones ---------- */
-
-@media (max-width: 600px) {
-  .page {
-    border-width: 8px;
-    padding-left: 10px;
-    padding-right: 10px;
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
