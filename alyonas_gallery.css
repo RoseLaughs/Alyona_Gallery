@@ -61,7 +61,7 @@ h1, h2, h3 {
 hr {
   border: 2px solid #f5b642;
 }
-/* pictures */
+/* images */
 img {
   width: 100%;
   animation: rise 1.5s;
@@ -92,8 +92,7 @@ img {
   font-size: 14px;
 }
 .about-row img {
-  width: 60%;
-  height: auto;
+  width: 40%;
   align-self: flex-start;
 }
 /* contact page */
@@ -117,7 +116,7 @@ img {
     transform: translateY(40px);
   }
 }
-/* phone */
+/* changes for phone */
 @media (max-width: 600px) {
   .about-row {
     flex-direction: column;
@@ -125,11 +124,14 @@ img {
   .about-row img {
     width: 100%;
   }
+  /* heading first, then selfie, then the text */
+  .about-text {
+    display: contents;
+  }
+  .about-text h1 {
+    order: -2;
+  }
   .portrait {
     order: -1;
-  }
-}
-  .about-row img {
-    width: 100%;
   }
 }
