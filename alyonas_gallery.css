@@ -13,7 +13,7 @@ body {
 .page {
   padding: 40px;
 }
-/* gold border that stays on the screen */
+/* gold border */
 .page::before {
   content: "";
   position: fixed;
