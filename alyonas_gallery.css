@@ -22,8 +22,10 @@ body {
   position: fixed;
   top: 0;
   left: 0;
-  right: 0;
-  bottom: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100lvh;
+  box-sizing: border-box;
   border: 20px solid #ffb43e;
   pointer-events: none;
   z-index: 10;
@@ -33,7 +35,7 @@ header, main {
   max-width: 900px;
   margin: auto;
 }
-/* site name */
+/* my name on the border */
 .site-name {
   position: fixed;
   top: 0;
@@ -46,6 +48,7 @@ header, main {
 nav {
   text-align: center;
 }
+
 nav a {
   color: #21005c;
   text-decoration: none;
@@ -107,7 +110,7 @@ img {
   color: #21005c;
   text-decoration: none;
 }
-/* animations */
+/* animation */
 @keyframes fade {
   from {
     border-color: transparent;
@@ -119,7 +122,7 @@ img {
     transform: translateY(40px);
   }
 }
-/* changes for phone */
+/* phone layout */
 @media (max-width: 600px) {
   .about-row {
     flex-direction: column;
@@ -127,18 +130,7 @@ img {
   .about-row img {
     width: 100%;
   }
-  /* heading first, then selfie, then the text */
-  .about-text {
-    display: contents;
-  }
-  .about-text h1 {
-    order: -2;
-  }
+  /* selfie above the text */
   .portrait {
     order: -1;
   }
-}
-  .portrait {
-    order: -1;
-  }
-}
