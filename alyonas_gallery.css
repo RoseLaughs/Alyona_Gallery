@@ -5,9 +5,15 @@ body {
   margin: 0;
 }
 
+@font-face {
+  font-family: "Gill Sans Heavy";
+  src: url("fonts/Gill Sans Heavy.otf");
+}
+
+/* gold border */
 .page {
-  border: 10px solid #ffb43e;
-  padding: 10px;
+  border: 20px solid #ffb43e;
+  padding: 20px;
   min-height: 100vh;
   box-sizing: border-box;
   position: relative;
@@ -19,16 +25,14 @@ header, main {
   margin: auto;
 }
 
-/* top */
+/* title on the border */
 .site-name {
   position: absolute;
-  top: -10px;
+  top: -20px;
   left: 50%;
   transform: translateX(-50%);
-  font-size: 9px;
-  line-height: 10px;
-  font-weight: bold;
-  white-space: nowrap;
+  font-size: 18px;
+  line-height: 20px;
 }
 
 nav {
@@ -42,22 +46,17 @@ nav a {
   margin: 5px;
 }
 
-nav a:hover {
-  text-decoration: underline;
-}
-
-nav a.active {
+nav a:hover, nav a.active {
   text-decoration: underline;
 }
 
 /* headings */
 h1, h2 {
-  font-family: Arial, sans-serif;
   text-align: center;
 }
 
-.section-title {
-  text-align: center;
+.site-name, .welcome-title, .section-title, .about-text h1, .contact-title {
+  font-family: "Gill Sans Heavy", Arial, sans-serif;
 }
 
 hr {
@@ -92,7 +91,6 @@ img {
   margin: 3px;
 }
 
-/* footer */
 .footer, .about-footer {
   text-align: center;
   font-size: 12px;
