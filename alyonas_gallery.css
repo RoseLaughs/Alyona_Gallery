@@ -35,7 +35,7 @@ header, main {
   max-width: 900px;
   margin: auto;
 }
-/* my name on the border */
+/* site name */
 .site-name {
   position: fixed;
   top: 0;
@@ -48,7 +48,6 @@ header, main {
 nav {
   text-align: center;
 }
-
 nav a {
   color: #21005c;
   text-decoration: none;
@@ -110,7 +109,7 @@ img {
   color: #21005c;
   text-decoration: none;
 }
-/* animation */
+/* animations */
 @keyframes fade {
   from {
     border-color: transparent;
@@ -130,7 +129,8 @@ img {
   .about-row img {
     width: 100%;
   }
-  /* selfie above the text */
+  /* selfie goes above the text */
   .portrait {
     order: -1;
   }
+}
