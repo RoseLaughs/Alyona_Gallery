@@ -1,8 +1,13 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   background-color: #e0fffb;
   color: #21005c;
   font-family: Georgia, serif;
   margin: 0;
+  overflow-x: hidden;
 }
 
 @font-face {
@@ -10,14 +15,22 @@ body {
   src: url("fonts/Gill Sans Heavy.otf");
 }
 
-/* gold border */
 .page {
+  padding: 40px;
+}
+
+/* gold border */
+.page::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
   border: 20px solid #ffb43e;
-  padding: 20px;
-  min-height: 100vh;
-  box-sizing: border-box;
-  position: relative;
-  animation: borderFade 2s;
+  pointer-events: none;
+  z-index: 10;
+  animation: fade 2s;
 }
 
 header, main {
@@ -25,10 +38,10 @@ header, main {
   margin: auto;
 }
 
-/* title on the border */
 .site-name {
-  position: absolute;
-  top: -20px;
+  position: fixed;
+  z-index: 11;
+  top: 0;
   left: 50%;
   transform: translateX(-50%);
   font-size: 18px;
@@ -37,7 +50,6 @@ header, main {
 
 nav {
   text-align: center;
-  margin-bottom: 15px;
 }
 
 nav a {
@@ -50,12 +62,11 @@ nav a:hover, nav a.active {
   text-decoration: underline;
 }
 
-/* headings */
-h1, h2 {
+h1, h2, h3 {
   text-align: center;
 }
 
-.site-name, .welcome-title, .section-title, .about-text h1, .contact-title {
+.site-name, h1, h2, h3 {
   font-family: "Gill Sans Heavy", Arial, sans-serif;
 }
 
@@ -65,35 +76,36 @@ hr {
 
 /* pictures */
 img {
-  max-width: 100%;
-  animation: rise 1.5s;
-}
-
-.hero-art img, .skyline, .logo-art img {
   width: 100%;
-}
-
-.pattern-art {
-  text-align: center;
+  animation: rise 1.5s;
 }
 
 .pattern-art img {
   width: 90%;
+  display: block;
+  margin: auto;
 }
 
 .poster-pair {
   display: flex;
-  justify-content: center;
 }
 
-.poster-pair img {
-  width: 48%;
-  margin: 3px;
+.poster, .poster-pair > img {
+  width: 50%;
+  padding: 3px;
 }
 
-.footer, .about-footer {
+.hand-art {
   text-align: center;
-  font-size: 12px;
+}
+
+.hand-art img {
+  width: 140px;
+}
+
+.caption, .footer, .about-footer {
+  text-align: center;
+  font-size: 14px;
 }
 
 /* about page */
@@ -109,6 +121,7 @@ img {
 
 .about-row img {
   width: 60%;
+  align-self: flex-start;
 }
 
 /* contact page */
@@ -122,21 +135,9 @@ img {
   text-decoration: none;
 }
 
-.hand-art {
-  text-align: center;
-}
-
-.hand-art img {
-  width: 140px;
-}
-
-/* animations */
-@keyframes borderFade {
+@keyframes fade {
   from {
     border-color: transparent;
-  }
-  to {
-    border-color: #ffb43e;
   }
 }
 
@@ -145,8 +146,19 @@ img {
     opacity: 0;
     transform: translateY(40px);
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+}
+
+/* phones */
+@media (max-width: 600px) {
+  .page {
+    padding: 30px;
+  }
+
+  .about-row {
+    flex-direction: column;
+  }
+
+  .about-row img {
+    width: 100%;
   }
 }
