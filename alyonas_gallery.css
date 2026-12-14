@@ -71,22 +71,6 @@ img {
   width: 100%;
   animation: rise 1.5s;
 }
-/* welcome text*/
-.geometric-art {
-  position: relative;
-}
-.welcome-title {
-  position: absolute;
-  top: 3%;
-  width: 78%;
-  margin: 0;
-  font-size: clamp(24px, 6vw, 52px);
-  color: #ffb43e;
-  text-shadow: 2px 2px 0 #21005c;
-}
-.poster-pair {
-  display: flex;
-}
 .poster-pair {
   display: flex;
 }
