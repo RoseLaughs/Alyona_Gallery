@@ -37,13 +37,8 @@ header, main {
 }
 /* site name */
 .site-name {
-  position: fixed;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 11;
+  text-align: center;
   font-size: 18px;
-  line-height: 20px;
 }
 nav {
   text-align: center;
