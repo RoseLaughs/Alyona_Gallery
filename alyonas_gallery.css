@@ -37,8 +37,10 @@ header, main {
 }
 /* site name */
 .site-name {
+  position: relative;
+  top: -10px;
   text-align: center;
-  font-size: 18px;
+  font-size: 21px;
 }
 nav {
   text-align: center;
@@ -80,7 +82,7 @@ img {
 }
 .caption, .footer, .about-footer {
   text-align: center;
-  font-size: 14px;
+  font-size: 18px;
 }
 /* about page */
 .about-row {
